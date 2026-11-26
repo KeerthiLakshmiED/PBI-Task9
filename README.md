@@ -1,9 +1,5 @@
 # 🏡 Property Sales Analysis
 
-![Power BI](https://shields.io)
-![Power Query](https://shields.io)
-![DAX](https://shields.io)
-
 ## 📌 Project Overview
 
 The **Property Sales Analysis** project focuses on preparing, transforming, and organizing real estate sales data using **Microsoft Power BI**. 
